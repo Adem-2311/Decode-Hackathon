@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="chat-bot.css">
+    <title>AI Chat Bot</title>
+</head>
+
+<body>
+
+    <div id="container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="status-indicator"></div>
+            <h1>AI Assistant></h1>
+            <p>How can I help you today ?</p>
+        </div>
+
+        <!-- Conversation -->
+        <div id="conversation"></div>
+
+        <!-- Input -->
+        <div class="input-container">
+            <div class="input-wrapper">
+                <textarea id="user-prompt" placeholder="Type your message..." rows="1"></textarea>
+                <button type="submit" id="submit-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22,2 15,22 11,13 2,9"></polygon>
+                    </svg>
+                </button>
+                <button type="file" id="photo-btn">
+                    image
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="chatbot.js" type="module"></script>
+</body>
+
+</html>
